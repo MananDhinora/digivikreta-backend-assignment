@@ -1,6 +1,6 @@
 # Service Membership API
 
-A backend API for managing service memberships (gym/coaching centre/salon) built with FastAPI, SQLAlchemy, and PostgreSQL.
+A backend API for managing service memberships.
 
 ## Tech Stack
 
